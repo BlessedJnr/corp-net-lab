@@ -1,0 +1,22 @@
+# Packet captures & large binaries
+*.pcap
+*.pcapng
+*.cap
+
+# Secrets, keys, certificates & raw backups
+*.key
+*.pem
+*.p12
+*.pfx
+*.env
+.env.*
+config-*.xml
+
+# Python & OS clutter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.DS_Store
+Thumbs.db
